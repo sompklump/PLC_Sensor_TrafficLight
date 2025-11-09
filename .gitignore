@@ -1,0 +1,82 @@
+# -----------------------------
+# CODESYS Project .gitignore
+# -----------------------------
+
+# Compiled / generated files
+*.app
+*.boot
+*.crc
+*.compiled-library
+*.compiled-library2
+*.trace
+*.sym
+*.log
+*.log.xml
+*.tmp
+*.xml~
+*.bak
+*.old
+
+# Device / target specific files
+*.devdesc.xml
+*.device.xml
+*.target
+*.targetdesc.xml
+*.package
+*.bootproject
+*.download
+
+# User-specific and workspace settings
+*.settings
+*.user.settings
+*.workspace
+*.workspace.xml
+*.config
+*.opt
+*.CodesysControl.cfg
+*.CodesysControl_User.cfg
+*.~u
+
+# Caches and build folders
+/Backup/
+/Build/
+/LibraryCache/
+/Generated/
+/Temp/
+/Tmp/
+/Output/
+/Intermediate/
+
+# Archives and backups
+*.zip
+*.tar
+*.gz
+*.7z
+*.projectarchive
+*.archive
+
+# Certificates and private keys
+*.pem
+*.pfx
+*.cer
+*.der
+*.key
+
+# OS / Editor junk files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# Optional: Visual artifacts or exports
+*.trace*
+*.csv
+*.xls
+*.xlsx
+
+# Simulation / precompile files
+*.bootinfo
+*.bootinfo_guids
+*.compileinfo
+*.precompilecache
